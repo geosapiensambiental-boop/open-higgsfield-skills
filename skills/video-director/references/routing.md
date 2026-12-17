@@ -55,6 +55,7 @@ To plug in a new skill: create `skills/<new>/`, then add **one row** here. If it
 | transition.flf | transition | bridge two shots, morph, match cut | shot-transitions | seam_ltx25_flf2v_transition.api.json | image=31.image; last_image=39.image; prompt=251:252.value | LTX-2.5 22B int8 (~31 GB peak VRAM) | transition.cut | max |
 | transition.cut | transition | plain cut or crossfade | film-assembly | - | - | none | - | draft,standard |
 | audio.voice | audio | narration, voice-over | voiceover | voice_chatterbox_multilingual.api.json | text=1.text; voice=2.audio; seed=1.seed | Chatterbox Multilingual (MIT) | - | * |
+| audio.voice_noref | audio | narration in any of 23 languages, model voice (no reference recording) | voiceover | voice_chatterbox_multilingual_noref.api.json | text=1.text; seed=1.seed; language=1.language | Chatterbox Multilingual (MIT) | - | * |
 | audio.music | audio | music bed, song | music-sfx | music_ace_step15.api.json | tags=4.tags; lyrics=4.lyrics; seconds=6.seconds; seed=4.seed | ACE-Step 1.5 | audio.music_mm | * |
 | audio.music_mm | audio | music fallback | music-sfx | music_minimax_music3.api.json | tags=13.caption; lyrics=13.lyrics | MiniMax Music 3 (license unverified) | - | - |
 | audio.sfx | audio | sound effect, ambience | music-sfx | sfx_stable_audio_open.api.json | prompt=3.text; seconds=5.seconds; seed=6.seed | Stable Audio Open 1.0 | audio.sfx3 | * |
