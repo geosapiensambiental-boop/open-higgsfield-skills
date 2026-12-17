@@ -15,6 +15,13 @@ Generated statically from the bundled workflows. Node packs are resolved against
 | SaveAudioMP3 | ComfyUI core (comfyanonymous/ComfyUI @b5a4321) |
 | TrimAudioDuration | ComfyUI core (comfyanonymous/ComfyUI @b5a4321) |
 
+### workflows/voice_chatterbox_multilingual_noref.api.json
+| class_type | node pack |
+|---|---|
+| FL_ChatterboxMultilingualTTS | https://github.com/filliptm/ComfyUI_Fill-ChatterBox |
+| SaveAudioMP3 | ComfyUI core (comfyanonymous/ComfyUI @b5a4321) |
+| TrimAudioDuration | ComfyUI core (comfyanonymous/ComfyUI @b5a4321) |
+
 ### workflows/voice_change_chatterbox.api.json
 | class_type | node pack |
 |---|---|
